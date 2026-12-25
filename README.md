@@ -4,7 +4,7 @@ Hardware verification notes for the Educational Picosatellite interface board. O
 
 ![Pin connections](reference_img/System_Diagram.jpg)
 
-All schematic diagrams are uploaded in [SCH](/SCH). Can download when checking.
+All schematic diagrams are uploaded in [SCH](/SCH). YOu can download when checking.
 
 | File | Device | Part | Datasheet | Covers |
 |---|---|---|---|---|
